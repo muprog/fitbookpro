@@ -1,0 +1,82 @@
+# Root level
+.DS_Store
+*.log
+*.tgz
+*.tar.gz
+
+# Environment variables (global)
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db
+
+# Dependency directories - ignore all node_modules
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+.output/
+.next/
+
+# Cache directories
+.cache/
+.turbo/
+.npm
+.eslintcache
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ========================
+# CLIENT SPECIFIC IGNORES
+# ========================
+/client/.env.local
+/client/.env.development.local
+/client/.env.test.local
+/client/.env.production.local
+/client/.eslintcache
+/client/coverage/
+/client/.next/
+/client/.nuxt/
+/client/.output/
+/client/.vuepress/dist
+/client/.DS_Store
+/client/*.log
+
+# ========================
+# SERVER SPECIFIC IGNORES
+# ========================
+/server/.env
+/server/.env.*
+/server/logs/
+/server/*.log
+/server/pids
+/server/*.pid
+/server/uploads/
+/server/temp/
+/server/storage/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output
